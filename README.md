@@ -1,7 +1,8 @@
 # Basic GUI with Threads – Aplicação Java
 
 Este projeto foi desenvolvido para a disciplina **SI400 – Programação Orientada a Objetos II**, com o objetivo de criar uma aplicação Java com interface gráfica (GUI) que demonstra o uso de **threads**, **leitura de arquivos** e **diálogos personalizados**.  
-O sistema foi desenvolvido individualmente, apesar de originalmente ser uma atividade em grupo.
+
+![java](https://github.com/user-attachments/assets/e64194e5-3472-4aaf-9d01-ad9b0d07f19f)
 
 ## Funcionalidades
 
